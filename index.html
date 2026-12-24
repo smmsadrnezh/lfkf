@@ -5,24 +5,45 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>بنیاد دانش آزاد | Libre/Free Knowledge Foundation</title>
 <style>
-body{font-family:Vazirmatn,Tahoma,sans-serif;max-width:60rem;margin:3rem auto;padding:0 1.25rem;line-height:2;color:#222;background:#fff}
-header{text-align:center;margin-bottom:2.5rem}
-header img{width:22rem;max-width:80%;height:auto}
-main{display:grid;grid-template-columns:1fr 1fr;gap:2rem 4rem}
-h1{font-size:1.4rem;line-height:1.6;margin:0 0 .5rem}
-p{margin:0 0 1rem}
-ul{margin:0;padding-inline-start:1.25rem}
-li{margin:.4rem 0}
-a{color:#06c}
-[lang=en]{font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.7}
-.social{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin:3rem 0 0;font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif}
-.social a{display:inline-flex;align-items:center;gap:.6rem;padding:.5rem 1.1rem;border:1px solid #ccc;border-radius:2rem;color:#222;text-decoration:none;line-height:1.5}
-.social a:hover,.social a:focus-visible{border-color:#222;background:#f5f5f5}
-.social svg{width:1.4rem;height:1.4rem;flex:none}
-@media (max-width:44rem){body{margin-top:1.5rem}main{grid-template-columns:1fr}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.8;color:#1a1a1a;background:#fff}
+[lang=en],.social{font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+.page{flex:1;width:100%;max-width:62rem;margin:0 auto;padding:clamp(.75rem,3.5vh,2.5rem) 1.5rem;display:flex;flex-direction:column;justify-content:center;gap:clamp(.9rem,4vh,2.75rem)}
+header{text-align:center;line-height:0}
+header img{height:clamp(5rem,24vh,12.5rem);width:auto;max-width:80%}
+main{display:grid;grid-template-columns:1fr 1fr;gap:1rem 4rem}
+h1{font-size:1.3rem;line-height:1.5;margin:0 0 .25rem}
+p{margin:0}
+section p{color:#555;font-size:.95rem;min-height:3.2em}
+ul{list-style:none;margin:.6rem 0 0;padding:0;border-top:1px solid #e2e2e2}
+li{border-bottom:1px solid #e2e2e2}
+li a{display:block;line-height:1.6rem;padding:clamp(.12rem,.75vh,.45rem) .25rem;color:#1a1a1a;text-decoration:none}
+li a:hover,li a:focus-visible{background:#f4f4f4;color:#06c}
+.social{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem}
+.social a{display:inline-flex;align-items:center;gap:.55rem;padding:.4rem 1rem;border:1px solid #ccc;border-radius:2rem;color:#1a1a1a;text-decoration:none;font-size:.95rem}
+.social a:hover,.social a:focus-visible{border-color:#1a1a1a;background:#f4f4f4}
+.social svg{width:1.3rem;height:1.3rem;flex:none}
+footer{background:#000;color:#bbb;font-size:.9rem}
+footer div{max-width:62rem;margin:0 auto;padding:.55rem 1.5rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1.5rem}
+footer a{color:#fff;font-weight:600;text-decoration:none;border-bottom:1px solid #777}
+footer a:hover,footer a:focus-visible{border-color:#fff}
+@media (max-width:44rem){
+.page{padding:.6rem 1.1rem;gap:clamp(.5rem,1.6vh,1.25rem)}
+header img{height:clamp(3.5rem,12vh,7rem)}
+main{grid-template-columns:1fr;gap:.8rem}
+h1{font-size:1.05rem;margin:0}
+section p{font-size:.85rem;line-height:1.5;min-height:0}
+ul{margin-top:.3rem}
+li a{line-height:1.45rem;padding:clamp(0rem,.35vh,.3rem) .25rem;font-size:.9rem}
+.social a{padding:.5rem;border-radius:50%}
+.social span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+footer{font-size:clamp(.66rem,3.05vw,.85rem)}
+footer div{padding:.45rem 1.1rem;flex-wrap:nowrap;white-space:nowrap;gap:0 .5rem}
+}
 </style>
 </head>
 <body>
+<div class="page">
 <header><img src="lfkf-logo.svg" width="480" height="285" alt="بنیاد دانش آزاد – Libre/Free Knowledge Foundation"></header>
 <main>
 <section>
@@ -55,5 +76,10 @@ a{color:#06c}
 <a href="https://t.me/+WGLP473SArAzMTUx" title="کانال تلگرام اخبار روز آزادی نرم‌افزار تهران – Software Freedom Day Tehran news channel on Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#26a5e4"/><path fill="#fff" d="M16.906 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg><span>Telegram SFD Tehran</span></a>
 <a href="https://groups.google.com/g/iranfsug" title="لیست پستی بنیاد دانش آزاد – Foundation mailing list on Google Groups (iranfsug)"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="#4285f4"><circle cx="8.5" cy="7.5" r="4"/><path d="M.5 19.5c0-4 3.6-6 8-6s8 2 8 6z"/></g><g fill="#8ab4f8"><path d="M14.4 11.1a5.5 5.5 0 0 0 0-7.2 4 4 0 1 1 0 7.2z"/><path d="M18.5 19.5c0-2.6-1.1-4.5-2.9-5.8 4.300-.4 7.900 1.700 7.900 5.800z"/></g></svg><span>Google Group</span></a>
 </nav>
+</div>
+<footer><div>
+<p>حامی مالی: <a href="https://m.sadrn.com">مسعود صدرنژاد</a></p>
+<p lang="en" dir="ltr">Sponsored by <a href="https://m.sadrn.com">Masoud Sadrnezhaad</a></p>
+</div></footer>
 </body>
 </html>
