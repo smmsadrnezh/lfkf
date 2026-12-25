@@ -1,0 +1,23 @@
+/* Site-wide footer from the lfkf.org homepage, fixed to the bottom of every archived page. */
+#lfkf-footer,#lfkf-footer *{all:unset}
+#lfkf-footer{position:fixed;right:0;bottom:0;left:0;z-index:990;display:block;box-sizing:border-box;background:#000;color:#bbb;font:400 14.4px/1.8 Vazirmatn,Tahoma,sans-serif;direction:rtl;text-align:right;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+#lfkf-footer>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;box-sizing:border-box;max-width:992px;margin:0 auto;padding:8.8px 24px}
+#lfkf-footer p{display:block}
+#lfkf-footer p[lang=en]{direction:ltr;text-align:left;font-family:system-ui,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+#lfkf-footer a{color:#fff;font-weight:600;cursor:pointer;border-bottom:1px solid #777}
+#lfkf-footer a:hover,#lfkf-footer a:focus-visible{border-color:#fff}
+#lfkf-footer-space{display:block;clear:both;height:44px}
+@media (max-width:44rem){
+#lfkf-footer{font-size:12.5px}
+#lfkf-footer>div{flex-direction:column;align-items:center;gap:0;padding:4.8px 17.6px 6.4px;line-height:1.55}
+#lfkf-footer p,#lfkf-footer p[lang=en]{line-height:1.55}
+#lfkf-footer-space{height:52px}
+}
+@media print{#lfkf-footer,#lfkf-footer-space{display:none}}
+/* Phones: wide tables and forms on the festival sites used to stretch the page and push the fixed footer off screen. */
+@media (max-width:44rem){
+.uk-table,[class*="uk-"] table,.formTableLayout{display:block;max-width:100%;overflow-x:auto}
+fieldset{min-width:0;max-width:100%}
+fieldset input:not([type=checkbox]):not([type=radio]),fieldset textarea,fieldset select{max-width:100%;box-sizing:border-box}
+}
+@media (max-width:22.5rem){#lfkf-footer{font-size:11.5px}#lfkf-footer-space{height:70px}}
